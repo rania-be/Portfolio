@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Veille — Rania Bendouba</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script>try{var t=localStorage.getItem("theme");if(t!=="night")t="day";document.documentElement.setAttribute("data-theme",t)}catch(e){document.documentElement.setAttribute("data-theme","day")}</script>
+</head>
+
+<body data-anim="bubbles">
+
+    <div class="custom-cursor"></div>
+
+    <header class="site-header">
+        <div class="nav-container">
+
+            <a href="index.html" class="logo" aria-label="Accueil">
+                <img class="logo-photo" src="accueil.jpg" alt="Rania Bendouba" width="48" height="48">
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Accueil</a>
+                <a href="profil.html">Profil</a>
+                <a href="formation.html">Formation</a>
+                <a href="competences.html">Compétences</a>
+                <a href="realisations.html">Réalisations</a>
+                <a href="veille.html" class="active">Veille</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <button class="theme-toggle" type="button" aria-label="Passer au thème nuit" aria-pressed="false">
+                <span class="theme-knob">
+                    <svg class="ti-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                    <svg class="ti-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+                </span>
+            </button>
+
+            <button class="menu-toggle" type="button"
+                aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- INTRODUCTION -->
+
+        <section class="veille-hero">
+            <div class="container">
+                <div class="veille-header">
+                    <h1>Veille technologique</h1>
+                    <p>
+                        Une veille organisée autour de trois thèmes, dont un
+                        qui fait le lien avec mon parcours en psychologie :
+                        le facteur humain en cybersécurité.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- THÈMES ET SOURCES -->
+
+        <section class="watch-themes-section">
+            <div class="container">
+
+                <div class="section-title">
+                    <h2>Thèmes et sources</h2>
+                </div>
+
+                <div class="watch-themes">
+
+                    <article class="watch-theme">
+                        <span class="watch-theme-number">01</span>
+                        <span class="watch-theme-tag">Thème obligatoire</span>
+                        <h3>Cybersécurité</h3>
+
+                        <ul class="watch-sources">
+                            <li class="watch-source">
+                                <span class="watch-source-origin">SC Media · rapport Verizon</span>
+                                <span class="watch-source-title"><a href="https://www.scworld.com/news/verizon-dbir-2026-vulnerability-exploits-top-initial-access-as-patching-coverage-falls" target="_blank" rel="noopener noreferrer">« Verizon DBIR 2026: Vulnerability exploits top initial access as patching coverage falls »</a></span>
+                                <span class="watch-source-date">20 mai 2026</span>
+                                <details class="watch-details">
+                                    <summary>Résumé et intérêt</summary>
+                                    <div class="watch-details-body">
+                                        <p>Selon le rapport DBIR 2026 de Verizon, l'exploitation de vulnérabilités est devenue le premier vecteur d'accès initial, avec 31 % des cas, devant le phishing (16 %) et l'abus d'identifiants (13 %). La part des vulnérabilités du catalogue KEV de la CISA entièrement corrigées est tombée de 38 % à 26 %, et le délai médian de correction est passé de 32 à 43 jours. Le rançongiciel est présent dans 48 % des violations analysées, mais la rançon médiane baisse (139 975 $) et 69 % des victimes refusent de payer. L'article note aussi une hausse de 240 % de l'abus d'outils de supervision et d'administration à distance.</p>
+                                        <p><strong>Intérêt pour ma veille.</strong> Il chiffre l'écart entre la vitesse des attaquants et celle des correctifs. C'est un argument concret pour le suivi des mises à jour, l'inventaire des équipements et le contrôle des outils d'administration à distance.</p>
+                                    </div>
+                                </details>
+                            </li>
+
+                            <li class="watch-source">
+                                <span class="watch-source-origin">ENISA</span>
+                                <span class="watch-source-title"><a href="https://www.enisa.europa.eu/sites/default/files/2026-01/ENISA%20Threat%20Landscape%202025_v1.2.pdf" target="_blank" rel="noopener noreferrer">« Threat Landscape 2025 »</a></span>
+                                <span class="watch-source-date">Octobre 2025</span>
+                                <details class="watch-details">
+                                    <summary>Résumé et intérêt</summary>
+                                    <div class="watch-details-body">
+                                        <p>Ce rapport analyse 4 875 incidents survenus dans l'Union européenne entre le 1er juillet 2024 et le 30 juin 2025. Les attaques par déni de service distribué représentent environ 77 % des incidents, surtout menées par des hacktivistes, tandis que les intrusions en représentent 17,8 %, dominées par la cybercriminalité. L'administration publique est le secteur le plus visé (38 %), et l'exploitation de vulnérabilités reste un vecteur d'accès majeur (21,3 %), avec des campagnes qui les exploitent dans les jours suivant leur divulgation. Le rapport décrit aussi une convergence croissante entre acteurs cybercriminels, étatiques et hacktivistes, et termine par des recommandations (durcissement des systèmes, gestion des accès et privilèges, protections réseau, supervision, résilience).</p>
+                                        <p><strong>Intérêt pour ma veille.</strong> Il donne la vue d'ensemble à l'échelle européenne et complète le panorama français de l'ANSSI. Ses recommandations sont organisées par domaine technique, ce qui est directement exploitable en administration réseau.</p>
+                                    </div>
+                                </details>
+                            </li>
+
+                            <li class="watch-source">
+                                <span class="watch-source-origin">ANSSI</span>
+                                <span class="watch-source-title"><a href="https://cyber.gouv.fr/nous-connaitre/publications/panoramas-de-la-cybermenace/panorama-de-la-cybermenace-2025/" target="_blank" rel="noopener noreferrer">« Panorama de la cybermenace 2025 »</a></span>
+                                <span class="watch-source-date">11 mars 2026</span>
+                                <details class="watch-details">
+                                    <summary>Résumé et intérêt</summary>
+                                    <div class="watch-details-body">
+                                        <p>L'ANSSI a traité 3 586 événements de sécurité en 2025, soit 18 % de moins qu'en 2024, dont 1 366 incidents confirmés, un nombre stable. Quatre secteurs concentrent 76 % des incidents : l'éducation et la recherche (34 %), les ministères et collectivités territoriales (24 %), la santé (10 %) et les télécommunications (9 %). Les rançongiciels sont légèrement en baisse (128 compromissions), alors que les incidents d'exfiltration de données passent de 130 à 196. Le rapport insiste sur l'exploitation de vulnérabilités d'équipements de bordure (pare-feu, VPN), les compromissions de services cloud et le détournement d'outils légitimes d'accès à distance. Il constate aussi que plus de 6 200 actifs en France restaient fin 2025 affectés par des vulnérabilités déjà très exploitées.</p>
+                                        <p><strong>Intérêt pour ma veille.</strong> C'est la source officielle française de référence. Elle traite directement de gestion des vulnérabilités, de sécurisation des accès distants et de continuité d'activité, des sujets centraux pour un administrateur systèmes et réseaux.</p>
+                                    </div>
+                                </details>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="watch-theme">
+                        <span class="watch-theme-number">02</span>
+                        <span class="watch-theme-tag">Thème obligatoire</span>
+                        <h3>Intelligence artificielle</h3>
+
+                        <ul class="watch-sources">
+                            <li class="watch-source">
+                                <span class="watch-source-origin">Stanford HAI</span>
+                                <span class="watch-source-title"><a href="https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report" target="_blank" rel="noopener noreferrer">« Inside the AI Index: 12 Takeaways from the 2026 Report »</a></span>
+                                <span class="watch-source-date">13 avril 2026</span>
+                                <details class="watch-details">
+                                    <summary>Résumé et intérêt</summary>
+                                    <div class="watch-details-body">
+                                        <p>Cet article présente les principaux enseignements du rapport annuel AI Index 2026 : un domaine qui atteint des capacités de rupture, tout en soulevant des questions urgentes sur le coût environnemental, la transparence et les bénéficiaires de la technologie. D'après les synthèses du rapport, les performances progressent rapidement (un benchmark de codage est passé d'environ 60 % à près de 100 % en un an), l'écart entre les meilleurs modèles américains et chinois s'est quasiment refermé, et les incidents d'IA documentés sont passés de 233 à 362.</p>
+                                        <p><strong>Intérêt pour ma veille.</strong> C'est la référence universitaire annuelle sur l'IA. Elle donne une vue globale des capacités, de l'adoption et des risques, utile pour comprendre ce que les entreprises vont devoir intégrer à leurs systèmes d'information.</p>
+                                    </div>
+                                </details>
+                            </li>
+
+                            <li class="watch-source">
+                                <span class="watch-source-origin">IEA · Agence internationale de l'énergie</span>
+                                <span class="watch-source-title"><a href="https://www.iea.org/reports/key-questions-on-energy-and-ai" target="_blank" rel="noopener noreferrer">« Key Questions on Energy and AI »</a></span>
+                                <span class="watch-source-date">16 avril 2026</span>
+                                <details class="watch-details">
+                                    <summary>Résumé et intérêt</summary>
+                                    <div class="watch-details-body">
+                                        <p>Ce rapport spécial fait suite à celui d'avril 2025, Energy and AI, et étudie comment la relation entre énergie et IA a évolué avec l'envolée des investissements dans les centres de données. Les dépenses d'investissement de cinq grandes entreprises technologiques ont dépassé 400 milliards de dollars en 2025 et devraient encore augmenter de 75 % en 2026. La consommation électrique des centres de données a bondi de 17 % en 2025, contre 3 % pour la demande mondiale, et devrait doubler d'ici 2030, celle des centres dédiés à l'IA triplant. Le rapport souligne que la consommation d'énergie par tâche d'IA a fortement baissé, mais que des usages bien plus énergivores se répandent, comme les agents d'IA. La croissance se heurte à des goulots d'étranglement (turbines à gaz, transformateurs, puces, raccordements au réseau), ce qui pousse le secteur vers l'électricité renouvelable, le nucléaire de petite taille et les batteries sur site.</p>
+                                        <p><strong>Intérêt pour ma veille.</strong> C'est une étude d'une agence internationale reconnue, fondée sur des données. Elle relie l'IA aux infrastructures (serveurs, centres de données, alimentation électrique), ce qui concerne directement mon futur métier d'administrateur systèmes et réseaux.</p>
+                                    </div>
+                                </details>
+                            </li>
+
+                            <li class="watch-source">
+                                <span class="watch-source-origin">McKinsey · D. Tinkoff, L. Van der Veken, M. Chui, T. Balakrishnan</span>
+                                <span class="watch-source-title"><a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" target="_blank" rel="noopener noreferrer">« The state of AI in 2026: On the road to ROI »</a></span>
+                                <span class="watch-source-date">25 août 2026</span>
+                                <details class="watch-details">
+                                    <summary>Résumé et intérêt</summary>
+                                    <div class="watch-details-body">
+                                        <p>Cette enquête annuelle mesure comment les organisations utilisent l'IA. 44 % des répondants déclarent que l'IA est déployée à l'échelle de l'entreprise, contre 38 % un an plus tôt, et 40 % des grandes organisations déploient des agents d'IA, contre 27 % l'an dernier. Près d'un tiers des répondants (32 %) ont renoncé à acheter un logiciel parce qu'ils ont pu le construire en interne avec des outils de codage agentique. Environ 20 % des organisations limitent leur usage de l'IA à cause des coûts d'exploitation, tandis que 37 % seulement attribuent un impact financier à l'IA, une part inchangée depuis 2025. Huit répondants sur dix disent que l'IA a amélioré leur productivité individuelle.</p>
+                                        <p><strong>Intérêt pour ma veille.</strong> Elle donne des chiffres sur l'adoption réelle de l'IA en entreprise, notamment dans l'informatique. Elle montre que les agents d'IA et les outils de codage changent la manière dont les entreprises choisissent leurs logiciels, ce qui concerne les futurs administrateurs systèmes chargés de les déployer et de les superviser.</p>
+                                    </div>
+                                </details>
+                            </li>
+                        </ul>
+                    </article>
+                    <article class="watch-theme watch-theme-personal">
+                        <span class="watch-theme-number">03</span>
+                        <span class="watch-theme-tag">Thème choisi</span>
+                        <h3>Le facteur humain et la cybersécurité</h3>
+
+                        <ul class="watch-sources">
+                            <li class="watch-source">
+                                <span class="watch-source-origin">IBM · Jonathan Reed</span>
+                                <span class="watch-source-title"><a href="https://www.ibm.com/think/insights/hacking-the-mind-why-psychology-matters-to-cybersecurity" target="_blank" rel="noopener noreferrer">« Hacking the mind: Why psychology matters to cybersecurity »</a></span>
+                                <span class="watch-source-date">6 février 2025</span>
+                                <details class="watch-details">
+                                    <summary>Résumé et intérêt</summary>
+                                    <div class="watch-details-body">
+                                        <p>L'article défend l'idée que la cybersécurité n'est plus seulement un enjeu technique mais un enjeu humain. Il décrit la psychologie des cybercriminels (motivations financières ou idéologiques, goût du risque, distance psychologique qui atténue le poids moral des actes) et l'exploitation du facteur humain par l'ingénierie sociale : phishing, vishing et smishing jouent sur la confiance, la peur, l'urgence et la curiosité. Il cite le rapport Verizon 2024, selon lequel l'élément humain intervient dans 68 % des violations de données. Il propose ensuite des pistes : formations inspirées de la théorie du nudge, culture de sécurité psychologique et analyse comportementale des utilisateurs pour détecter les anomalies.</p>
+                                        <p><strong>Intérêt pour ma veille.</strong> Cette source crédible et récente donne une vue d'ensemble de mon thème. Elle montre pourquoi les attaques ciblent l'humain plutôt que la machine et présente des solutions concrètes de prévention, utiles pour sensibiliser des utilisateurs en tant qu'administrateur systèmes et réseaux.</p>
+                                    </div>
+                                </details>
+                            </li>
+
+                            <li class="watch-source">
+                                <span class="watch-source-origin">ResearchGate</span>
+                                <span class="watch-source-title"><a href="https://www.researchgate.net/publication/382225217_Psychology_in_Cybersecurity_Unveiling_the_Human_Dimensions_of_Digital_Resilience" target="_blank" rel="noopener noreferrer">« Psychology in Cybersecurity: Unveiling the Human Dimensions of Digital Resilience »</a></span>
+                                <details class="watch-details">
+                                    <summary>Résumé et intérêt</summary>
+                                    <div class="watch-details-body">
+                                        <p>Cette revue de littérature étudie le croisement entre psychologie et cybersécurité, en partant du principe que la sécurité est étroitement liée au comportement et à la cognition humaine. Elle mobilise la psychologie, l'économie comportementale et l'expertise en cybersécurité. Elle aborde le rôle des facteurs humains, les tactiques de manipulation de l'ingénierie sociale, l'importance d'une conception centrée sur l'utilisateur et l'impact psychologique des cybermenaces sur les individus et les organisations. Son but est de mieux comprendre la prise de décision et les biais pour bâtir des systèmes plus résilients.</p>
+                                        <p><strong>Intérêt pour ma veille.</strong> C'est la source la plus académique de mon troisième thème. Elle donne un cadre théorique, davantage qu'un angle appliqué, et fait le lien avec ma formation en psychologie.</p>
+                                    </div>
+                                </details>
+                            </li>
+
+                            <li class="watch-source">
+                                <span class="watch-source-origin">Brenda K. Wiederhold</span>
+                                <span class="watch-source-title"><a href="https://doi.org/10.1089/cyber.2024.0307" target="_blank" rel="noopener noreferrer">« Wired for Exhaustion: The Urgent Need for Human-Centric Cybersecurity »</a></span>
+                                <span class="watch-source-date">Cyberpsychology, Behavior, and Social Networking, vol. 27, n° 10, octobre 2024</span>
+                                <details class="watch-details">
+                                    <summary>Résumé et intérêt</summary>
+                                    <div class="watch-details-body">
+                                        <p>Cet article court souligne que l'accent mis sur les solutions technologiques éclipse souvent un aspect tout aussi crucial, l'élément humain de la cybersécurité. Il avance que les cybercriminels cherchent souvent à exploiter les vulnérabilités humaines plutôt qu'à affronter des défenses techniques et que les apports de la cyberpsychologie peuvent renforcer la sécurité. Il insiste sur le soutien dont ont besoin les équipes de cybersécurité, dont le travail repose sur la vigilance, l'expertise et la résilience humaines. Il recommande aux organisations de repérer les points de friction qui nuisent à la performance humaine, comme la forte rotation du personnel, et de former tous les profils, techniques ou non.</p>
+                                        <p><strong>Intérêt pour ma veille.</strong> Cette source est publiée dans une revue scientifique de psychologie et date de 2024. Elle apporte un angle différent de mes autres articles : celui des professionnels de la cybersécurité (stress, fatigue, résilience), et non seulement celui des utilisateurs. Elle montre que le facteur humain concerne aussi ceux qui défendent les systèmes, ce qui m'intéresse pour mon futur métier d'administrateur systèmes et réseaux.</p>
+                                    </div>
+                                </details>
+                            </li>
+                        </ul>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- DISPOSITIF DE VEILLE -->
+
+        <section class="watch-tools-section">
+            <div class="container">
+
+                <div class="section-title">
+                    <h2>Dispositif de veille</h2>
+                </div>
+
+                <div class="watch-tools">
+
+                    <div class="watch-tool">
+                        <span class="watch-tool-number">01</span>
+                        <h3>Google Alertes</h3>
+                        <p>Alertes sur des mots-clés liés aux trois thèmes.</p>
+                    </div>
+
+                    <div class="watch-tool">
+                        <span class="watch-tool-number">02</span>
+                        <h3>Feedly</h3>
+                        <p>Regroupement des flux d'actualité des sources suivies.</p>
+                    </div>
+
+                    <div class="watch-tool">
+                        <span class="watch-tool-number">03</span>
+                        <h3>ResearchGate</h3>
+                        <p>Suivi des publications de recherche, notamment sur le facteur humain.</p>
+                    </div>
+
+                    <div class="watch-tool">
+                        <span class="watch-tool-number">04</span>
+                        <h3>Pearltrees</h3>
+                        <p>Classement et conservation des sources retenues par thème.</p>
+                    </div>
+
+                </div>
+
+                <div class="watch-cta">
+                    <a href="https://www.pearltrees.com/raniabe"
+                       class="btn btn-primary"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Consulter ma collection Pearltrees
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
